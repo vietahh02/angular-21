@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@plugin "daisyui";
+
+
+:root {
+  --error: #ff0000;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+.input-error {
+  border-color: var(--error);
+}
